@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <title>Mapa Electoral Argentina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <main class="site">
+    <header class="hero">
+      <div class="topbar">
+        <div class="brand">Argentina Electoral</div>
+        <div class="controls">
+          <button id="btnArgentina" type="button">Mapa nacional</button>
+          <select id="selectorProvincia" aria-label="Seleccionar provincia"></select>
+        </div>
+      </div>
+      <div class="headline">
+        <h1>Planificación de fiscales</h1>
+        <p>Lectura territorial de mesas, escuelas y cobertura recomendada por provincia y departamento.</p>
+      </div>
+    </header>
+
+    <section id="kpis" class="kpis" aria-label="Indicadores"></section>
+
+    <section class="workspace">
+      <article class="map-card">
+        <div class="map-meta">
+          <div>
+            <h2 id="mapTitle">Argentina</h2>
+            <p id="mapSubtitle">Elegí una provincia para navegar al mapa departamental.</p>
+          </div>
+          <span class="pill">Interactivo</span>
+        </div>
+        <div id="mapContainer" class="map-container"></div>
+      </article>
+
+      <aside class="detail-card" aria-live="polite">
+        <h2 id="detailTitle">Mapa nacional</h2>
+        <div id="detailBody"><p>Hacé clic en una provincia para abrir su mapa departamental.</p></div>
+      </aside>
+    </section>
+
+    <footer class="footer">Mapa Electoral Argentina · datos departamentales y escuelas</footer>
+  </main>
+
+  <script src="js/datos_elecciones.js"></script>
+  <script src="js/manifest.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
